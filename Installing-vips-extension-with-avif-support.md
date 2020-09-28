@@ -1,5 +1,5 @@
 ### Step 1: Install the vips library - minimum version: 8.9.0
-Vips started supporting avif in version 8.9.0 [1](https://github.com/libvips/libvips/issues/1364)
+Vips started supporting avif [in version 8.9.0](https://github.com/libvips/libvips/issues/1364)
 
 This probably means you cannot simply use the version from your package manager.
 
