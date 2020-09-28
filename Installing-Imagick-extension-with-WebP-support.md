@@ -26,7 +26,9 @@ sudo apt build-dep imagemagick
 wget https://imagemagick.org/download/ImageMagick.tar.gz
 tar xvzf ImageMagick.tar.gz
 cd into the dir
-./configure --with-heic=yes   # PS: If you also want webp, also use this flag: --with-webp=yes
+./configure --with-heic=yes   
+# PS: If you also want webp, also use this flag: --with-webp=yes
+# PPS: If you also want vips, also turn on the --with-modules flag (https://github.com/libvips/libvips/issues/343)
 sudo make
 sudo make install
 sudo ldconfig /usr/local/lib
