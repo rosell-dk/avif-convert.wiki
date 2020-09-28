@@ -28,7 +28,8 @@ tar xvzf ImageMagick.tar.gz
 cd into the dir
 ./configure --with-heic=yes   
 # PS: If you also want webp, also use this flag: --with-webp=yes
-# PPS: If you also want vips, also turn on the --with-modules flag (https://github.com/libvips/libvips/issues/343)
+# PPS: If you also want vips, also turn on the --with-modules flag 
+#      (see https://github.com/libvips/libvips/issues/343 and https://github.com/libvips/libvips/issues/418)
 sudo make
 sudo make install
 sudo ldconfig /usr/local/lib
