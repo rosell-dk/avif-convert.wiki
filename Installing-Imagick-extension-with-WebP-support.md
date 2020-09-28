@@ -1,3 +1,9 @@
+I HAVE NOT succeeded this yet!
+
+Here is a (rather old) install guide to try:
+https://medium.com/@eplt/5-minutes-to-install-imagemagick-with-heic-support-on-ubuntu-18-04-digitalocean-fe2d09dcef1
+
+
 ## Ubuntu 20.04
 The process is similar to [Installing Imagick extension with WebP support](https://github.com/rosell-dk/webp-convert/wiki/Installing-Imagick-extension-with-WebP-support).
 
